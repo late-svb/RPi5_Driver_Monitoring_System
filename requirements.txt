@@ -1,0 +1,13 @@
+# 8팀 졸음·부주의 운전 감지 - Raspberry Pi 5 (Raspberry Pi OS 64-bit) venv 설치 목록
+# pip install -r requirements.txt
+
+mediapipe>=0.10.9        # 얼굴 랜드마크 (Face Landmarker, face_landmarker.task)
+opencv-python>=4.8       # 카메라 입력, 화면 표시, YOLO ONNX 추론 (cv2.dnn)
+numpy
+flask>=2.2               # PC 브라우저로 음악 · 경고음 전송 (music_web.py)
+pillow                   # 음악 패널 한글 표시 (music_gesture.py)
+mutagen                  # mp3 길이 읽기 (없어도 실행은 됨)
+
+# pip이 아닌 apt로 설치: sudo apt install python3-tk fonts-nanum
+#   python3-tk  : A 키(mp3 추가 대화상자)
+#   fonts-nanum : 음악 패널 한글 글꼴
